@@ -1,0 +1,65 @@
+body {
+    background-color: #040d18; 
+    font-family: sans-serif;
+}
+
+.todo-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 4px;
+}
+
+.custom-input-group {
+    background-color: #26a69a; 
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.custom-input-group input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.btn-add {
+    background-color: white;
+    color: #26a69a;
+    border-radius: 50% !important;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.list-container {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    min-height: 50px;
+}
+
+.btn-finish {
+    background-color: #00aeef;
+    color: white;
+    border: none;
+}
+
+.btn-delete {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+}
+
+.bg-pink {
+    background-color: #e91e63;
+}
+
+.bg-blue {
+    background-color: #00aeef;
+}
+
+.stat-item {
+    font-size: 0.9rem;
+}

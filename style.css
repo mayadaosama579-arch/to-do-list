@@ -1,0 +1,30 @@
+body{
+    background-color: #06111c; }
+.add-bar{
+     background-color: #009688;
+     }
+.task-input{
+     background-color: #4db6ac !important; 
+    }
+.add-btn{ 
+    width: 50px; 
+    height: 50px; 
+    margin-left: -12px;
+     color: #009688 !important;
+     }
+.blue{ 
+    background-color: #03a9f4 !important;
+ }
+.pink{ 
+    background-color: #e91e63 !important; 
+}
+.list-box {
+     background-color: #e0e0e0; 
+     
+    }
+.add-btn i {
+    transition: transform 0.4s;
+}
+.add-btn:hover i {
+    transform: rotate(90deg);
+}

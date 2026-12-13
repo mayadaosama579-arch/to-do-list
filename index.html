@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-vh-100">
+  <div class="container py-3 py-md-5">
+    <h2 class="text-white text-center my-4 fw-bold">To Do List</h2>
+
+    <div class="col-12 col-md-10 col-lg-8 mx-auto bg-white px-2 px-md-3 py-4 py-md-5">
+
+      <div class="add-bar d-flex align-items-center py-2 py-md-3 ps-2 ps-md-4 pe-2">
+        <input type="text" id="taskInput" class="task-input form-control form-control-lg border-0 text-white">
+        <button id="addBtn" class="add-btn btn bg-white rounded-circle flex-shrink-0 position-relative d-flex justify-content-center align-items-center fs-5 p-0">
+          <i class="fas fa-plus"></i>
+        </button>
+      </div>
+
+      <div id="taskList" class="list-box d-flex flex-column gap-2 p-2 p-md-3">
+        <div id="empMsg" class="bg-white p-2 fs-5 text-secondary">No Tasks To Show</div>
+      </div>
+
+      <div class="d-flex justify-content-end gap-2 mt-3 px-2">
+        <button id="finishBtn" class="blue btn btn-sm text-white fw-bold px-3">Finish</button>
+       <button id="deleteAllBtn" class="pink btn btn-sm text-white fw-bold px-3">Delete</button>
+      </div>
+
+      <div class="d-flex justify-content-between mt-2 px-2 small fw-bold">
+        <div>Tasks <span id="tasksCount" class="badge pink">0</span></div>
+<div>Completed <span id="completedCount" class="badge blue">0</span></div>
+
+    </div>
+  </div>
+      <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
+</body>
+</html>
